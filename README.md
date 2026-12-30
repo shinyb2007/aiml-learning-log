@@ -1,7 +1,21 @@
-# AI & ML — Winter Shutdown Shift
+# AIML Learning Log — Shreeya Routray
 
-4th Sem MSME warm-up repo · **VSSUT Burla**  
-**Name:** Shreeya Routray (`2502190005`)
+B.Tech Mechanical & Smart Manufacturing Engineering, VSSUT Burla · Even Semester 2026-27  
+**Reg No:** `2502190005` · **GitHub:** [`@shinyb2007`](https://github.com/shinyb2007)
+
+---
+
+## Winter Pre-Training (14 Dec 2026 – 3 Jan 2027)
+
+| Day | Repo | One thing I learnt |
+| :--- | :--- | :--- |
+| 1 | [`microsoft/ML-For-Beginners`](https://github.com/microsoft/ML-For-Beginners) | Stats explains past data and relationships; ML trains models to predict patterns on new data. |
+| 2 | [`googlecreativelab/teachablemachine-community`](https://github.com/googlecreativelab/teachablemachine-community) | Built a 2-class image classifier (~30 images/class) on [Teachable Machine](https://teachablemachine.withgoogle.com) and saw how background, lighting, and angle changes easily bias predictions. |
+| 3 | [`afshinea/stanford-cs-229-machine-learning`](https://github.com/afshinea/stanford-cs-229-machine-learning) | Bias vs. variance using a petrol engine analogy: underfitting = fixed carburetor setting; overfitting = tuning for one test rig's fuel/weather only. |
+| 4 | [`scikit-learn/scikit-learn`](https://github.com/scikit-learn/scikit-learn) | Picked *Recognizing hand-written digits* from the gallery; lathe analogy: `fit()` = training the setup on scrap to lock in offsets/feed rate, `predict()` = running a fresh billet. |
+| 5 | [`trekhleb/homemade-machine-learning`](https://github.com/trekhleb/homemade-machine-learning) | Checked the microchip QC *Logistic Regression (non-linear boundary)* demo; *ghar ka khana* (from scratch) teaches math & debugging, while libraries belong in factories for speed & reliability. |
+| 6 | [`rougier/numpy-100`](https://github.com/rougier/numpy-100) | Solved `#1–#10` in Colab; neatest one-liner: `np.nonzero([1, 2, 0, 0, 4, 0])[0]` — unpacks the tuple to pull out `[0 1 4]` directly as a clean index array. |
+| 7 | [`dair-ai/ML-YouTube-Courses`](https://github.com/dair-ai/ML-YouTube-Courses) | Curated free university ML lecture series — swapping one web-series episode this week for a lecture. |
 
 ---
 
@@ -29,13 +43,6 @@ At home in Dhenkanal, small fabrication workshops can lose time and material whe
 
 ---
 
-## Pre-Training Warm-Up (0-21)
+## Semester Log
 
-- [x] **Day 1 — What is Machine Learning?:** Starred [`microsoft/ML-For-Beginners`](https://github.com/microsoft/ML-For-Beginners) and read `1-Introduction`. Answered the debate prompt: stats focuses on explaining past data and relationships, while ML trains models to predict patterns on new data.
-- [x] **Day 2 — Supervised Learning (Zero Code):** Built a quick 2-class image model (~30 images per class) using [Teachable Machine](https://teachablemachine.withgoogle.com) (`googlecreativelab/teachablemachine-community`) and tested how background, lighting, and angle changes easily fooled it.
-- [x] **Day 3 — ML Vocabulary (Bias vs. Variance):** Checked the *Tips and tricks* cheat sheet in [`afshinea/stanford-cs-229-machine-learning`](https://github.com/afshinea/stanford-cs-229-machine-learning). Shared a petrol engine + smart manufacturing analogy for underfitting (fixed carburetor setting) vs. overfitting (tuning for one test rig's fuel/weather only).
-- [x] **Day 4 — The Toolbox (`scikit-learn`):** Starred [`scikit-learn/scikit-learn`](https://github.com/scikit-learn/scikit-learn) and picked *Recognizing hand-written digits* from the example gallery. Shared a lathe analogy: `fit()` = training the setup on scrap to lock in offsets and feed rate; `predict()` = running that setup on a fresh billet.
-- [x] **Day 5 — Ghar ka ML (`homemade-machine-learning`):** Starred [`trekhleb/homemade-machine-learning`](https://github.com/trekhleb/homemade-machine-learning) and checked the *Logistic Regression (non-linear boundary)* microchip QC demo. Reflected on *ghar ka khana* (from scratch) vs. *restaurant* (libraries): building from scratch teaches the math and debugging, while battle-tested libraries belong in factories for speed and reliability—so we need both.
-- [x] **Day 6 — NumPy Warm-Up (`numpy-100`):** Solved exercises `#1–#10` from [`rougier/numpy-100`](https://github.com/rougier/numpy-100) in Colab. Shared the neatest one-liner: `np.nonzero([1, 2, 0, 0, 4, 0])[0]` — unpacks the tuple to pull out `[0 1 4]` directly as a clean index array.
-
-
+- **Week 1 (Days 1–7):** Starred all 6 pre-training warm-up repos + `ML-YouTube-Courses`, completed Jobs 00–10, solved NumPy exercises `#1–#10` in Colab, participated in *Chai Pe Charcha #1* (hostel WiFi poll: *CS229 cheat sheets*), and structured this learning log.

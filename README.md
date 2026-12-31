@@ -7,15 +7,16 @@ B.Tech Mechanical & Smart Manufacturing Engineering, VSSUT Burla · Even Semeste
 
 ## Winter Pre-Training (14 Dec 2026 – 3 Jan 2027)
 
-| Day | Repo | One thing I learnt |
-| :--- | :--- | :--- |
-| 1 | [`microsoft/ML-For-Beginners`](https://github.com/microsoft/ML-For-Beginners) | Stats explains past data and relationships; ML trains models to predict patterns on new data. |
-| 2 | [`googlecreativelab/teachablemachine-community`](https://github.com/googlecreativelab/teachablemachine-community) | Built a 2-class image classifier (~30 images/class) on [Teachable Machine](https://teachablemachine.withgoogle.com) and saw how background, lighting, and angle changes easily bias predictions. |
-| 3 | [`afshinea/stanford-cs-229-machine-learning`](https://github.com/afshinea/stanford-cs-229-machine-learning) | Bias vs. variance using a petrol engine analogy: underfitting = fixed carburetor setting; overfitting = tuning for one test rig's fuel/weather only. |
-| 4 | [`scikit-learn/scikit-learn`](https://github.com/scikit-learn/scikit-learn) | Picked *Recognizing hand-written digits* from the gallery; lathe analogy: `fit()` = training the setup on scrap to lock in offsets/feed rate, `predict()` = running a fresh billet. |
-| 5 | [`trekhleb/homemade-machine-learning`](https://github.com/trekhleb/homemade-machine-learning) | Checked the microchip QC *Logistic Regression (non-linear boundary)* demo; *ghar ka khana* (from scratch) teaches math & debugging, while libraries belong in factories for speed & reliability. |
-| 6 | [`rougier/numpy-100`](https://github.com/rougier/numpy-100) | Solved `#1–#10` in Colab; neatest one-liner: `np.nonzero([1, 2, 0, 0, 4, 0])[0]` — unpacks the tuple to pull out `[0 1 4]` directly as a clean index array. |
-| 7 | [`dair-ai/ML-YouTube-Courses`](https://github.com/dair-ai/ML-YouTube-Courses) | Curated free university ML lecture series — swapping one web-series episode this week for a lecture. |
+| Day | Date | Repo | One thing I learnt |
+| :--- | :--- | :--- | :--- |
+| 1 | — | [`microsoft/ML-For-Beginners`](https://github.com/microsoft/ML-For-Beginners) | Stats explains past data and relationships; ML trains models to predict patterns on new data. |
+| 2 | — | [`googlecreativelab/teachablemachine-community`](https://github.com/googlecreativelab/teachablemachine-community) | Built a 2-class image classifier (~30 images/class) on [Teachable Machine](https://teachablemachine.withgoogle.com) and saw how background, lighting, and angle changes easily bias predictions. |
+| 3 | — | [`afshinea/stanford-cs-229-machine-learning`](https://github.com/afshinea/stanford-cs-229-machine-learning) | Bias vs. variance using a petrol engine analogy: underfitting = fixed carburetor setting; overfitting = tuning for one test rig's fuel/weather only. |
+| 4 | — | [`scikit-learn/scikit-learn`](https://github.com/scikit-learn/scikit-learn) | Picked *Recognizing hand-written digits* from the gallery; lathe analogy: `fit()` = training the setup on scrap to lock in offsets/feed rate, `predict()` = running a fresh billet. |
+| 5 | Mon 28 Dec | [`trekhleb/homemade-machine-learning`](https://github.com/trekhleb/homemade-machine-learning) | Checked the microchip QC *Logistic Regression (non-linear boundary)* demo; *ghar ka khana* (from scratch) teaches math & debugging, while libraries belong in factories for speed & reliability. |
+| 6 | Tue 29 Dec | [`rougier/numpy-100`](https://github.com/rougier/numpy-100) | Solved `#1–#10` in Colab; neatest one-liner: `np.nonzero([1, 2, 0, 0, 4, 0])[0]` — unpacks the tuple to pull out `[0 1 4]` directly as a clean index array. |
+| 7 | Wed 30 Dec | [`dair-ai/ML-YouTube-Courses`](https://github.com/dair-ai/ML-YouTube-Courses) | Curated free university ML lecture series — swapping one web-series episode this week for a lecture. |
+| 8 | Thu 31 Dec | [`TheAlgorithms/Python`](https://github.com/TheAlgorithms/Python) | Skimmed `machine_learning/decision_tree.py` (first 30 lines: node depth, min leaf size, MSE scorecard) and built a text decision tree for *"Should I attend the 8 AM class?"* using attendance %, remaining bunk buffer, mood, and boredom. |
 
 ---
 
@@ -45,4 +46,5 @@ At home in Dhenkanal, small fabrication workshops can lose time and material whe
 
 ## Semester Log
 
-- **Week 1 (Days 1–7):** Starred all 6 pre-training warm-up repos + `ML-YouTube-Courses`, completed Jobs 00–10, solved NumPy exercises `#1–#10` in Colab, participated in *Chai Pe Charcha #1* (hostel WiFi poll: *CS229 cheat sheets*), and structured this learning log.
+- **Week 1 (Days 1–7, through 30 Dec 2026):** Starred all 6 pre-training warm-up repos + `ML-YouTube-Courses`, completed Jobs 00–10, solved NumPy exercises `#1–#10` in Colab, participated in *Chai Pe Charcha #1* (hostel WiFi poll: *CS229 cheat sheets*), and structured this learning log.
+- **Week 2 (Day 8, 31 Dec 2026):** Starred `TheAlgorithms/Python`, reviewed `machine_learning/decision_tree.py`, and shared a real-life 8 AM class attendance decision tree.

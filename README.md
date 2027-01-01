@@ -49,4 +49,4 @@ At home in Dhenkanal, small fabrication workshops can lose time and material whe
 
 - **Week 1 (Days 1–7, through 30 Dec 2026):** Starred all 6 pre-training warm-up repos + `ML-YouTube-Courses`, completed Jobs 00–10, solved NumPy exercises `#1–#10` in Colab, participated in *Chai Pe Charcha #1* (hostel WiFi poll: *CS229 cheat sheets*), and structured this learning log.
 - **Week 2 (Day 8, 31 Dec 2026):** Starred `TheAlgorithms/Python`, reviewed `machine_learning/decision_tree.py`, and shared a real-life 8 AM class attendance decision tree.
-- **Week 2 (Day 9, 01 Jan 2027):** Starred `dmlc/xgboost`, noted `GBDT` (Gradient Boosted Decision Trees), and mapped bagging vs. boosting to hostel attendance habits.
+- **Week 2 (Day 9, 01 Jan 2027):** Starred `dmlc/xgboost`, noted `GBDT` (Gradient Boosted Decision Trees), and mapped bagging vs. boosting to hostel attendance habits

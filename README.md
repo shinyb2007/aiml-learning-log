@@ -17,6 +17,7 @@ B.Tech Mechanical & Smart Manufacturing Engineering, VSSUT Burla · Even Semeste
 | 6 | Tue 29 Dec | [`rougier/numpy-100`](https://github.com/rougier/numpy-100) | Solved `#1–#10` in Colab; neatest one-liner: `np.nonzero([1, 2, 0, 0, 4, 0])[0]` — unpacks the tuple to pull out `[0 1 4]` directly as a clean index array. |
 | 7 | Wed 30 Dec | [`dair-ai/ML-YouTube-Courses`](https://github.com/dair-ai/ML-YouTube-Courses) | Curated free university ML lecture series — swapping one web-series episode this week for a lecture. |
 | 8 | Thu 31 Dec | [`TheAlgorithms/Python`](https://github.com/TheAlgorithms/Python) | Skimmed `machine_learning/decision_tree.py` (first 30 lines: node depth, min leaf size, MSE scorecard) and built a text decision tree for *"Should I attend the 8 AM class?"* using attendance %, remaining bunk buffer, mood, and boredom. |
+| 9 | Fri 01 Jan | [`dmlc/xgboost`](https://github.com/dmlc/xgboost) | Read the README intro (`GBDT` = Gradient Boosted Decision Trees) and mapped bagging (mass-bunk majority vote) vs. boosting (attending regularly after getting caught with negative attendance for proxy). |
 
 ---
 
@@ -48,3 +49,4 @@ At home in Dhenkanal, small fabrication workshops can lose time and material whe
 
 - **Week 1 (Days 1–7, through 30 Dec 2026):** Starred all 6 pre-training warm-up repos + `ML-YouTube-Courses`, completed Jobs 00–10, solved NumPy exercises `#1–#10` in Colab, participated in *Chai Pe Charcha #1* (hostel WiFi poll: *CS229 cheat sheets*), and structured this learning log.
 - **Week 2 (Day 8, 31 Dec 2026):** Starred `TheAlgorithms/Python`, reviewed `machine_learning/decision_tree.py`, and shared a real-life 8 AM class attendance decision tree.
+- **Week 2 (Day 9, 01 Jan 2027):** Starred `dmlc/xgboost`, noted `GBDT` (Gradient Boosted Decision Trees), and mapped bagging vs. boosting to hostel attendance habits.
